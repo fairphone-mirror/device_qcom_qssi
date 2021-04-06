@@ -282,6 +282,11 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
+ifeq ($(TARGET_BUILD_MMITEST),false)
+$(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
+$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+endif
+
 # Enable virtual A/B compression
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_baseline.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
