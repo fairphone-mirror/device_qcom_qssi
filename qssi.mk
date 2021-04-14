@@ -207,6 +207,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.vendor.qfp=true
 
+#MMITest
+PRODUCT_PACKAGES += MMITest
+
 
 # USB default HAL
 PRODUCT_PACKAGES += \
