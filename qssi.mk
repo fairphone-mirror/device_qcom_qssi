@@ -253,6 +253,13 @@ endif
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
 
+#Enable sysrilcmd
+PRODUCT_PACKAGES += \
+		    qcrilhook \
+		    qcrilhook.xml \
+		    sysrilcmd \
+		    sysrilcmd.xml
+
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE:=true
 
 
