@@ -210,6 +210,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+PRODUCT_COPY_FILES += \
+frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
+
+PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 
 # USB default HAL
 PRODUCT_PACKAGES += \
