@@ -151,3 +151,4 @@ ro.media.recorder-max-base-layer-fps = 60
 #Battery Property
 ro.charger.enable_suspend = 1
 
+ro.com.google.clientidbase=android-alcatel
