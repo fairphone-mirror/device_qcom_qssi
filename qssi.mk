@@ -284,8 +284,8 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
-ifeq ($(TARGET_BUILD_MMITEST),false)
 $(call inherit-product, vendor/partner_gms/products/gms.mk)
+ifeq ($(TARGET_BUILD_MMITEST),false)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
