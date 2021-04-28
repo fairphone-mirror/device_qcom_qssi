@@ -123,9 +123,9 @@ OVERRIDE_TARGET_DEVICE := FP4
 PRODUCT_EXTRA_VNDK_VERSIONS := 30 31 32
 
 ifeq ($(TARGET_BUILD_VARIANT),user)
-PRODUCT_DEFAULT_DEV_CERTIFICATE := build/target/product/security_release/releasekey
+PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security_release/releasekey
 else
-PRODUCT_DEFAULT_DEV_CERTIFICATE := build/target/product/security/testkey
+PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
 endif
 
 #Initial bringup flags
@@ -310,8 +310,8 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
-ifeq ($(TARGET_BUILD_MMITEST),false)
 $(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
+ifeq ($(TARGET_BUILD_MMITEST),false)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
