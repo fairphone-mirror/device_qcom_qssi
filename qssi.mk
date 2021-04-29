@@ -211,10 +211,12 @@ PRODUCT_PROPERTY_OVERRIDES += \
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+ifeq ($(TARGET_BUILD_MMITEST),false)
 PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
 
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
+endif
 
 # USB default HAL
 PRODUCT_PACKAGES += \
@@ -284,8 +286,8 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
-$(call inherit-product, vendor/partner_gms/products/gms.mk)
 ifeq ($(TARGET_BUILD_MMITEST),false)
+$(call inherit-product, vendor/partner_gms/products/gms.mk)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
@@ -299,8 +301,6 @@ ifeq (true,$(call math_gt_or_eq,$(SHIPPING_API_LEVEL),29))
   PRODUCT_ARTIFACT_PATH_REQUIREMENT_IGNORE_PATHS := /system/system_ext/
   PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := true
 endif
-
-PRODUCT_PROPERTY_OVERRIDES := ro.config.ringtone=Noises1.ogg
 
 ###################################################################################
 # This is the End of target.mk file.
