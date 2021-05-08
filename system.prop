@@ -137,7 +137,7 @@ ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 
 #Expose aux camera for below packages
-vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.mmi
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.mmi,com.fp.camera
 
 #Add snapcam in privapp list
 persist.vendor.camera.privapp.list=org.codeaurora.snapcam
