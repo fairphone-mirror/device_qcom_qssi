@@ -234,6 +234,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_SYSTEM_PROPERTIES += \
     persist.device_config.runtime_native_boot.iorap_perfetto_enable=true
 
+#FP4-263, mfg_util, liquan.zhou.t2m, 20210510
+PRODUCT_PACKAGES += mfg_util
+PRODUCT_PACKAGES += mfg_utild
+
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
