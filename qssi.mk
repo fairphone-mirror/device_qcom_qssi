@@ -275,6 +275,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/aw882xx_cali:system/bin/aw882xx_cali
 
+#zxz add for qnovo qns 3rd part charge algorithm service
+PRODUCT_COPY_FILES += \
+    device/qcom/lito/fp4/qnovo/qns:system/bin/qns
+
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_VENDOR_MOVE_ENABLED := true
