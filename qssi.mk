@@ -328,6 +328,7 @@ ifeq ($(ENABLE_VIRTUAL_AB), true)
 endif
 
 PRODUCT_PACKAGES += WallpaperPicker
+PRODUCT_PACKAGES += FPCamera
 
 # Include mainline components and QSSI whitelist
 ifeq (true,$(call math_gt_or_eq,$(SHIPPING_API_LEVEL),29))
