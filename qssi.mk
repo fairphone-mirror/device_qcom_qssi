@@ -321,6 +321,11 @@ PRODUCT_PACKAGES += Robust \
      libwifitestmodejni \
      TctWlanTestMode
 endif
+
+PRODUCT_PACKAGES += \
+      smcd \
+      OneTouchFeedback
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
