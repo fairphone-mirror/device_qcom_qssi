@@ -115,6 +115,9 @@ TARGET_USES_QCOM_BSP := false
 # RRO configuration
 TARGET_USES_RRO := true
 
+# change density to 400
+ro.sf.lcd_density=400
+
 #[BUGFIX]-MOD-BEGIN by T2M.ZhangJie,12/08/2020,10277814,
 TARGET_USES_NQ_NFC := false
 #[BUGFIX]-MOD-END by T2M.ZhangJie
