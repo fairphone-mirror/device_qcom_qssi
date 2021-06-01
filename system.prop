@@ -169,3 +169,7 @@ arm64.memtag.process.system_server=off
 ro.launcher.blur.appLaunch=0
 
 ro.com.google.clientidbase=android-alcatel
+
+#Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
+persist.vendor.data.iwlan.enable=true
+
