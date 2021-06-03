@@ -249,6 +249,9 @@ frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permi
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
 
+#Iris
+PRODUCT_PACKAGES += Iris
+
 # USB default HAL
 PRODUCT_PACKAGES += \
     android.hardware.usb@1.0-service
