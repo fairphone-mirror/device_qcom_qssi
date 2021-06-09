@@ -97,8 +97,15 @@ PRODUCT_PROPERTY_OVERRIDES  += \
 
 PRODUCT_NAME := $(VENDOR_QTI_DEVICE)
 PRODUCT_DEVICE := $(VENDOR_QTI_DEVICE)
-PRODUCT_BRAND := qti
-PRODUCT_MODEL := qssi system image for arm64
+PRODUCT_BRAND := Fairphone
+PRODUCT_MODEL := FP4
+PRODUCT_MANUFACTURER := Fairphone
+
+# MODIFIED-BEGIN by Gu xiaocong, 2019-12-04,BUG-8671753
+# OVERRIDE_TARGET_PRODUCT change
+OVERRIDE_TARGET_PRODUCT := FP4
+OVERRIDE_TARGET_DEVICE := FP4
+# MODIFIED-END by Gu xiaocong,BUG-8671753
 
 #Initial bringup flags
 TARGET_USES_AOSP := false
@@ -107,6 +114,9 @@ TARGET_USES_QCOM_BSP := false
 
 # RRO configuration
 TARGET_USES_RRO := true
+
+# change density to 400
+ro.sf.lcd_density=400
 
 #[BUGFIX]-MOD-BEGIN by T2M.ZhangJie,12/08/2020,10277814,
 TARGET_USES_NQ_NFC := false
@@ -144,6 +154,7 @@ PRODUCT_PACKAGES += android.hardware.media.omx@1.0-impl
 # Audio configuration file
 -include $(TOPDIR)vendor/qcom/opensource/audio-hal/primary-hal/configs/qssi/qssi.mk
 -include $(TOPDIR)vendor/qcom/opensource/commonsys/audio/configs/qssi/qssi.mk
+-include $(TOPDIR)vendor/st/nfc/st21nfc/NfcDeviceConfig.mk
 AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 USE_LIB_PROCESS_GROUP := true
 
@@ -200,6 +211,22 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.vendor.qfp=true
 
+#FP4-263, mfg_util, liquan.zhou.t2m, 20210510
+PRODUCT_PACKAGES += mfg_util
+PRODUCT_PACKAGES += mfg_utild
+
+#MMITest
+PRODUCT_PACKAGES += MMITest
+
+ifeq ($(TARGET_BUILD_MMITEST),false)
+PRODUCT_COPY_FILES += \
+frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
+
+PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
+endif
+
+#Iris
+PRODUCT_PACKAGES += Iris
 
 # USB default HAL
 PRODUCT_PACKAGES += \
@@ -227,6 +254,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/aw882xx_cali:system/bin/aw882xx_cali
+
+#zxz add for qnovo qns 3rd part charge algorithm service
+PRODUCT_COPY_FILES += \
+    device/qcom/lito/fp4/qnovo/qns:system/bin/qns
+
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_VENDOR_MOVE_ENABLED := true
@@ -239,6 +273,13 @@ endif
 
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
+
+#Enable sysrilcmd
+PRODUCT_PACKAGES += \
+		    qcrilhook \
+		    qcrilhook.xml \
+		    sysrilcmd \
+		    sysrilcmd.xml
 
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE:=true
 
@@ -259,9 +300,17 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
+ifeq ($(TARGET_BUILD_MMITEST),false)
+$(call inherit-product, vendor/partner_gms/products/gms.mk)
+$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+endif
+
 ifeq ($(ENABLE_VIRTUAL_AB), true)
     $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
 endif
+
+PRODUCT_PACKAGES += WallpaperPicker
+PRODUCT_PACKAGES += FPCamera
 
 # Include mainline components and QSSI whitelist
 ifeq (true,$(call math_gt_or_eq,$(SHIPPING_API_LEVEL),29))
@@ -269,6 +318,19 @@ ifeq (true,$(call math_gt_or_eq,$(SHIPPING_API_LEVEL),29))
   PRODUCT_ARTIFACT_PATH_REQUIREMENT_IGNORE_PATHS := /system/system_ext/
   PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := true
 endif
+
+ifeq ($(TARGET_BUILD_VARIANT),userdebug)
+PRODUCT_PACKAGES += Robust \
+     robustd \
+     memtester \
+     libwifi_robust_jni \
+     libwifitestmodejni \
+     TctWlanTestMode
+endif
+
+PRODUCT_PACKAGES += \
+      smcd \
+      OneTouchFeedback
 
 ###################################################################################
 # This is the End of target.mk file.

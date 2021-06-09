@@ -128,13 +128,16 @@ ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 
 #Expose aux camera for below packages
-vendor.camera.aux.packagelist=org.codeaurora.snapcam
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.mmi,com.fp.camera
 
 #enable IZat OptInApp overlay
 persist.vendor.overlay.izat.optin=rro
 
 # Property for backup NTP Server
 persist.backup.ntpServer="0.pool.ntp.org"
+
+# Enable in-band ring
+persist.bluetooth.disableinbandringing=false
 
 #Property to enable Mag filter
 persist.vendor.sensors.enable.mag_filter=true
@@ -150,4 +153,9 @@ ro.media.recorder-max-base-layer-fps = 60
 
 #Battery Property
 ro.charger.enable_suspend = 1
+
+ro.com.google.clientidbase=android-alcatel
+
+#Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
+persist.vendor.data.iwlan.enable=true
 
