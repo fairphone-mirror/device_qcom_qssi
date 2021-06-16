@@ -176,3 +176,6 @@ ro.com.google.clientidbase=android-alcatel
 #Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
 persist.vendor.data.iwlan.enable=true
 
+#Modify by shaopan.tang 2021-06-15 [FP4-870]Disable VT
+persist.dbg.vt_avail_ovr=0
+
