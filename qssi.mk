@@ -332,6 +332,9 @@ PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
 
+PRODUCT_COPY_FILES += \
+      device/qcom/lito/splash/bootanimation.zip:system/media/bootanimation.zip
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
