@@ -241,6 +241,12 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_PACKAGES += mfg_util
 PRODUCT_PACKAGES += mfg_utild
 
+# add for mmitest in user version
+ifeq ($(TARGET_BUILD_VARIANT),user)
+PRODUCT_PACKAGES += mm-audio-ftm
+endif
+# end
+
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
