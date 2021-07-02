@@ -347,3 +347,5 @@ PRODUCT_COPY_FILES += \
 ###################################################################################
 $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 ###################################################################################
+
+$(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
