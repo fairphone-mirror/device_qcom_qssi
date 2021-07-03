@@ -154,7 +154,13 @@ ro.media.recorder-max-base-layer-fps = 60
 #Battery Property
 ro.charger.enable_suspend = 1
 
+#for double sensor to control screen 
+ro.config.double_lightsensor=true
+
 ro.com.google.clientidbase=android-alcatel
+ro.com.google.clientidbase.ms=android-orange-fr-revc
+ro.com.google.clientidbase.vs=android-orange-fr-revc
+ro.product.brand1=orange
 
 #Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
 persist.vendor.data.iwlan.enable=true
