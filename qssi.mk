@@ -255,6 +255,9 @@ frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permi
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
 
+PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
+
+
 #Iris
 PRODUCT_PACKAGES += Iris
 
