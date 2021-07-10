@@ -250,15 +250,15 @@ endif
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
-#EmailPartnerProvider
-PRODUCT_PACKAGES += EmailPartnerProvider
-
 ifeq ($(TARGET_BUILD_MMITEST),false)
 PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
 
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
+
+PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
+
 
 #Iris
 PRODUCT_PACKAGES += Iris
@@ -376,3 +376,5 @@ PRODUCT_COPY_FILES += \
 ###################################################################################
 $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 ###################################################################################
+
+$(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
