@@ -250,6 +250,9 @@ endif
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+#EmailPartnerProvider
+PRODUCT_PACKAGES += EmailPartnerProvider
+
 ifeq ($(TARGET_BUILD_MMITEST),false)
 PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
