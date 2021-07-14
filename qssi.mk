@@ -308,6 +308,7 @@ ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
 
+PRODUCT_PACKAGES += FairphoneActivator
 
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
