@@ -183,3 +183,6 @@ persist.vendor.data.iwlan.enable=true
 #Modify by shaopan.tang 2021-06-15 [FP4-870]Disable VT
 persist.dbg.vt_avail_ovr=0
 
+#Modify by shaopan.tang 2021-07-21 [FP4-1539]esim removed after factory reset
+masterclear.allow_retain_esim_profiles_after_fdr=1
+
