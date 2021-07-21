@@ -160,10 +160,12 @@ USE_LIB_PROCESS_GROUP := true
 
 PRODUCT_PACKAGES += fs_config_files
 
+# [TCT-NB][FOTA] MODIFIED-BEGIN by JI.Chen,2021/07/21, add update_engine_sideload for recovery mode
 ifeq ($(ENABLE_AB), true)
 #A/B related packages
 PRODUCT_PACKAGES += update_engine \
     update_engine_client \
+    update_engine_sideload \
     update_verifier \
     bootctrl.msmnile \
     android.hardware.boot@1.0-impl \
