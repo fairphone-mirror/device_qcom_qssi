@@ -352,6 +352,8 @@ PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += FPCamera
 PRODUCT_PACKAGES += PlayAutoInstallStub
 
+
+PRODUCT_PACKAGES += SetupWizardOverlay
 # Include mainline components and QSSI whitelist
 ifeq (true,$(call math_gt_or_eq,$(SHIPPING_API_LEVEL),29))
   $(call inherit-product, device/qcom/qssi/qssi_whitelist.mk)
