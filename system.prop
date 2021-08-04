@@ -169,3 +169,6 @@ persist.dbg.vt_avail_ovr=0
 #Modify by shaopan.tang 2021-07-21 [FP4-1539]esim removed after factory reset
 masterclear.allow_retain_esim_profiles_after_fdr=1
 
+#Modify by renjie.zhang  [FP4-2125][GCF_FT]F51_3 IPv6 Privacy Extension verification
+persist.vendor.data.profile_update=true
+
