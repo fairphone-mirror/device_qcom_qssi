@@ -116,7 +116,7 @@ PRODUCT_MANUFACTURER := Fairphone
 
 # MODIFIED-BEGIN by Gu xiaocong, 2019-12-04,BUG-8671753
 # OVERRIDE_TARGET_PRODUCT change
-OVERRIDE_TARGET_PRODUCT := FP4
+OVERRIDE_TARGET_PRODUCT := FP4eea
 OVERRIDE_TARGET_DEVICE := FP4
 # MODIFIED-END by Gu xiaocong,BUG-8671753
 
@@ -342,7 +342,7 @@ AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
 ifeq ($(TARGET_BUILD_MMITEST),false)
-$(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
+$(call inherit-product-if-exists, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
