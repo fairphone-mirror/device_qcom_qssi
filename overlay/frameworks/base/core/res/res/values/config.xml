@@ -45,4 +45,12 @@
         <item>0:2:15</item>  <!-- ID0:Fingerprint:Strong -->
     </string-array>
 
+    <!--[BUG]-Modify-Begin by shaopan.tang 2021-08-23 [FP4-2574]NULL DeviceCapabilities in AC -->
+    <string-array translatable="false" name="config_telephonyEuiccDeviceCapabilities">
+        <item>"gsm,9"</item>
+        <item>"utran,10"</item>
+        <item>"eutran,15"</item>
+    </string-array>
+    <!--[BUG]-Modify-End by shaopan.tang -->
+
 </resources>
