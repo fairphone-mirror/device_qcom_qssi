@@ -377,6 +377,11 @@ PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
 
+#PSI config
+PRODUCT_PACKAGES += \
+      PSI \
+      psi_config.json
+
 PRODUCT_COPY_FILES += \
       device/qcom/lito/splash/bootanimation.zip:system/media/bootanimation.zip
 
