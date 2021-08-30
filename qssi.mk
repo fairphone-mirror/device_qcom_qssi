@@ -240,6 +240,7 @@ PRODUCT_SYSTEM_PROPERTIES += \
 #FP4-263, mfg_util, liquan.zhou.t2m, 20210510
 PRODUCT_PACKAGES += mfg_util
 PRODUCT_PACKAGES += mfg_utild
+PRODUCT_PACKAGES += fpconfig_util
 
 # add for mmitest in user version
 ifeq ($(TARGET_BUILD_VARIANT),user)
