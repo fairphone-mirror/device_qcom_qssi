@@ -376,6 +376,13 @@ PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
 
+PRODUCT_COPY_FILES +=\
+        device/qcom/lito/tuxera/exfatck:system/bin/exfatck \
+        device/qcom/lito/tuxera/exfatdebug:system/bin/exfatdebug \
+        device/qcom/lito/tuxera/exfatlabel:system/bin/exfatlabel \
+        device/qcom/lito/tuxera/exfatvsn:system/bin/exfatvsn \
+        device/qcom/lito/tuxera/mkexfat:system/bin/mkexfat
+
 #PSI config
 PRODUCT_PACKAGES += \
       PSI \
