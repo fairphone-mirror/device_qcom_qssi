@@ -359,6 +359,14 @@ PRODUCT_COPY_FILES +=\
         device/qcom/lito/tuxera/exfatvsn:system/bin/exfatvsn \
         device/qcom/lito/tuxera/mkexfat:system/bin/mkexfat
 
+ifeq ($(TARGET_BUILD_VARIANT),user)
+    $(warning "exFat kernel module in user Build")
+    $(shell cp -f device/qcom/lito/tuxera/texfat.user.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
+else
+    $(warning "exFat kernel module in userdebug Build")
+    $(shell cp -f device/qcom/lito/tuxera/texfat.userdebug.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
+endif
+
 #PSI config
 PRODUCT_PACKAGES += \
       PSI \
