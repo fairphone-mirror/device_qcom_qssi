@@ -191,3 +191,6 @@ persist.vendor.data.profile_update=true
 
 #FP4-2872, disable ramdump
 persist.vendor.ssr.restart_level=ALL_ENABLE
+
+# FP4-3340 Google Lens integration 
+ro.com.google.lens.oem_image_package=com.fp.camera
