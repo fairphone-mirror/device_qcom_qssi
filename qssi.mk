@@ -258,7 +258,8 @@ PRODUCT_PACKAGES += EmailPartnerProvider
 
 ifeq ($(TARGET_BUILD_MMITEST),false)
 PRODUCT_COPY_FILES += \
-frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
+frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml \
+frameworks/native/data/etc/com_google_lens_feature.xml:system/etc/permissions/com_google_lens_feature.xml
 
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
