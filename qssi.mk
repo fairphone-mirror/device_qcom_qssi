@@ -351,6 +351,8 @@ PRODUCT_PACKAGES += Robust \
      TctWlanTestMode
 endif
 
+PRODUCT_PACKAGES += libexif
+
 PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
