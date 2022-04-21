@@ -332,6 +332,7 @@ PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += FPCamera
 PRODUCT_PACKAGES += PlayAutoInstallStub
 PRODUCT_PACKAGES += MyFairPhone
+PRODUCT_PACKAGES += QuickAccessWallet
 
 
 PRODUCT_PACKAGES += SetupWizardOverlay
