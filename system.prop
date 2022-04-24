@@ -16,7 +16,8 @@ persist.rild.nitz_short_ons_3=
 ril.subscription.types=NV,RUIM
 DEVICE_PROVISIONED=1
 # Set network mode to (NR_LTE_TDSCDMA_CDMA_EVDO_GSM_WCDMA, NR_LTE_TDSCDMA_CDMA_EVDO_GSM_WCDMA) for 8+8 mode device on DSDS mode
-ro.telephony.default_network=33,33
+#Modify by zhangrenjie [FP4-1669]Device is defaulted to 4G preferred instead of 5G/NR
+ro.telephony.default_network=26,26
 
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
@@ -128,7 +129,7 @@ ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 
 #Expose aux camera for below packages
-vendor.camera.aux.packagelist=org.codeaurora.snapcam
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.mmi,com.fp.camera
 
 #Add snapcam in privapp list
 persist.vendor.camera.privapp.list=org.codeaurora.snapcam
@@ -138,6 +139,9 @@ persist.vendor.overlay.izat.optin=rro
 
 # Property for backup NTP Server
 persist.backup.ntpServer="0.pool.ntp.org"
+
+# Enable in-band ring
+persist.bluetooth.disableinbandringing=false
 
 #Property to enable Mag filter
 persist.vendor.sensors.enable.mag_filter=true
@@ -154,3 +158,28 @@ ro.media.recorder-max-base-layer-fps = 60
 #Battery Property
 ro.charger.enable_suspend = 1
 
+#for double sensor to control screen 
+ro.config.double_lightsensor=true
+
+ro.com.google.clientidbase=android-alcatel
+
+#Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
+persist.vendor.data.iwlan.enable=true
+
+#Modify by shaopan.tang 2021-06-15 [FP4-870]Disable VT
+persist.dbg.vt_avail_ovr=0
+
+#Modify by shaopan.tang 2021-07-21 [FP4-1539]esim removed after factory reset
+masterclear.allow_retain_esim_profiles_after_fdr=1
+
+#Modify by renjie.zhang  [FP4-2125][GCF_FT]F51_3 IPv6 Privacy Extension verification
+persist.vendor.data.profile_update=true
+
+#FP4-2872, disable ramdump
+persist.vendor.ssr.restart_level=ALL_ENABLE
+
+# FP4-3340 Google Lens integration 
+ro.com.google.lens.oem_image_package=com.fp.camera
+
+# FP4-3383 Google Lens integration 
+ro.com.google.lens.oem_camera_package=com.fp.camera
