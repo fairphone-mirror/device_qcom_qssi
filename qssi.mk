@@ -118,8 +118,8 @@ MAINLINE_PATCH_LEVEL_1 := true
 
 # MODIFIED-BEGIN by Gu xiaocong, 2019-12-04,BUG-8671753
 # OVERRIDE_TARGET_PRODUCT change
-OVERRIDE_TARGET_PRODUCT := FP4eea
-OVERRIDE_TARGET_DEVICE := FP4
+#OVERRIDE_TARGET_PRODUCT := FP4eea
+#OVERRIDE_TARGET_DEVICE := FP4
 # MODIFIED-END by Gu xiaocong,BUG-8671753
 
 PRODUCT_EXTRA_VNDK_VERSIONS := 30 31 32
@@ -253,7 +253,7 @@ endif
 # end
 
 #MMITest
-PRODUCT_PACKAGES += MMITest
+#PRODUCT_PACKAGES += MMITest
 
 #EmailPartnerProvider
 PRODUCT_PACKAGES += EmailPartnerProvider
@@ -266,7 +266,7 @@ frameworks/native/data/etc/com_google_lens_feature.xml:system/etc/permissions/co
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
 
-PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
+#PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
 
 
 #Iris
@@ -298,12 +298,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
-PRODUCT_COPY_FILES += \
-    device/qcom/qssi/aw882xx_cali:system/bin/aw882xx_cali
+#PRODUCT_COPY_FILES += \
+   #device/qcom/qssi/aw882xx_cali:system/bin/aw882xx_cali
 
 #zxz add for qnovo qns 3rd part charge algorithm service
-PRODUCT_COPY_FILES += \
-    device/qcom/lito/fp4/qnovo/qns:system/bin/qns
+#PRODUCT_COPY_FILES += \
+    #device/qcom/lito/fp4/qnovo/qns:system/bin/qns
 
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
@@ -346,8 +346,8 @@ AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
 ifeq ($(TARGET_BUILD_MMITEST),false)
-$(call inherit-product-if-exists, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
-$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+#$(call inherit-product-if-exists, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
+#$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
 # Enable virtual A/B compression
@@ -383,28 +383,28 @@ PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
 
-PRODUCT_COPY_FILES +=\
-        device/qcom/lito/tuxera/exfatck:system/bin/exfatck \
-        device/qcom/lito/tuxera/exfatdebug:system/bin/exfatdebug \
-        device/qcom/lito/tuxera/exfatlabel:system/bin/exfatlabel \
-        device/qcom/lito/tuxera/exfatvsn:system/bin/exfatvsn \
-        device/qcom/lito/tuxera/mkexfat:system/bin/mkexfat
+#PRODUCT_COPY_FILES +=\
+        #device/qcom/lito/tuxera/exfatck:system/bin/exfatck \
+        #device/qcom/lito/tuxera/exfatdebug:system/bin/exfatdebug \
+        #device/qcom/lito/tuxera/exfatlabel:system/bin/exfatlabel \
+        #device/qcom/lito/tuxera/exfatvsn:system/bin/exfatvsn \
+        #device/qcom/lito/tuxera/mkexfat:system/bin/mkexfat
 
-ifeq ($(TARGET_BUILD_VARIANT),user)
-    $(warning "exFat kernel module in user Build")
-    $(shell cp -f device/qcom/lito/tuxera/texfat.user.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
-else
-    $(warning "exFat kernel module in userdebug Build")
-    $(shell cp -f device/qcom/lito/tuxera/texfat.userdebug.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
-endif
+#ifeq ($(TARGET_BUILD_VARIANT),user)
+    #$(warning "exFat kernel module in user Build")
+    #$(shell cp -f device/qcom/lito/tuxera/texfat.user.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
+#else
+    #$(warning "exFat kernel module in userdebug Build")
+    #$(shell cp -f device/qcom/lito/tuxera/texfat.userdebug.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)
+#endif
 
 #PSI config
 PRODUCT_PACKAGES += \
       PSI \
       psi_config.json
 
-PRODUCT_COPY_FILES += \
-      device/qcom/lito/splash/bootanimation.zip:system/media/bootanimation.zip
+#PRODUCT_COPY_FILES += \
+      #device/qcom/lito/splash/bootanimation.zip:system/media/bootanimation.zip
 
 ###################################################################################
 # This is the End of target.mk file.
