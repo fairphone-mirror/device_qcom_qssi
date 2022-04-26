@@ -319,10 +319,10 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
-ifeq ($(TARGET_BUILD_MMITEST),false)
-$(call inherit-product, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
-$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
-endif
+#ifeq ($(TARGET_BUILD_MMITEST),false)
+#$(call inherit-product, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
+#$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+#endif
 
 ifeq ($(ENABLE_VIRTUAL_AB), true)
     $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
