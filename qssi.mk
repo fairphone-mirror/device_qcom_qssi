@@ -95,6 +95,9 @@ TARGET_USES_NEW_ION := true
 
 ENABLE_AB ?= true
 
+# Enable virtual-ab by default. liquan.zhou.t2m. 20220507.
+ENABLE_VIRTUAL_AB := true
+
 TARGET_DEFINES_DALVIK_HEAP := true
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, device/qcom/qssi/common64.mk)
