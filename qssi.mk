@@ -414,4 +414,6 @@ PRODUCT_PACKAGES += \
 $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 ###################################################################################
 
+$(call inherit-product-if-exists, device/t2m/common/qssi.mk)
+
 $(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
