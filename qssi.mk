@@ -393,6 +393,13 @@ PRODUCT_PACKAGES += \
         #device/qcom/lito/tuxera/exfatvsn:system/bin/exfatvsn \
         #device/qcom/lito/tuxera/mkexfat:system/bin/mkexfat
 
+PRODUCT_PACKAGES += \
+        exfatck \
+        exfatdebug \
+        exfatlabel \
+        exfatvsn \
+        mkexfat
+
 #ifeq ($(TARGET_BUILD_VARIANT),user)
     #$(warning "exFat kernel module in user Build")
     #$(shell cp -f device/qcom/lito/tuxera/texfat.user.unsigned.ko device/qcom/lito/tuxera/texfat.unsigned.ko)

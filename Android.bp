@@ -46,3 +46,49 @@ soong_config_string_variable {
     name: "bredr_or_btadva",
     values: ["bredr", "btadva"],
 }
+
+cc_prebuilt_binary {
+    name: "exfatck",
+    srcs: ["tuxera/exfatck"
+    ],
+    symlinks: [
+        "exfatck"
+    ],
+}
+
+cc_prebuilt_binary {
+    name: "exfatdebug",
+    srcs: ["tuxera/exfatdebug",
+    ],
+    symlinks: [
+        "exfatdebug",
+    ],
+}
+
+cc_prebuilt_binary {
+    name: "exfatlabel",
+    srcs: ["tuxera/exfatlabel"
+    ],
+    symlinks: [
+        "exfatlabel"
+    ],
+}
+
+cc_prebuilt_binary {
+    name: "exfatvsn",
+    srcs: ["tuxera/exfatvsn"
+    ],
+    symlinks: [
+        "exfatvsn"
+    ],
+}
+
+cc_prebuilt_binary {
+    name: "mkexfat",
+    srcs: [
+        "tuxera/mkexfat"
+    ],
+    symlinks: [
+        "mkexfat"
+    ],
+}
