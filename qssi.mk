@@ -350,7 +350,7 @@ endif
 
 ifeq ($(TARGET_BUILD_MMITEST),false)
 $(call inherit-product-if-exists, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
-#$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
 # Enable virtual A/B compression
