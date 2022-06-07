@@ -267,7 +267,7 @@ frameworks/native/data/etc/com_google_lens_feature.xml:system/etc/permissions/co
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
 endif
 
-#PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
+PRODUCT_COPY_FILES += device/qcom/qssi/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
 
 #MMITest
 PRODUCT_PACKAGES += MMITest
