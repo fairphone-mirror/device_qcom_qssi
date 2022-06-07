@@ -269,6 +269,8 @@ endif
 
 #PRODUCT_COPY_FILES += device/qcom/lito/fp4/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
 
+#MMITest
+PRODUCT_PACKAGES += MMITest
 
 #Iris
 PRODUCT_PACKAGES += Iris
