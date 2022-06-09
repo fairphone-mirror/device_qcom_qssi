@@ -398,7 +398,8 @@ PRODUCT_PACKAGES += \
         exfatdebug \
         exfatlabel \
         exfatvsn \
-        mkexfat
+        mkexfat \
+        aw882xx_cali
 
 #ifeq ($(TARGET_BUILD_VARIANT),user)
     #$(warning "exFat kernel module in user Build")

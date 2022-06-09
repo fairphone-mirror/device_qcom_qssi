@@ -83,3 +83,14 @@ cc_prebuilt_binary {
         "mkexfat"
     ],
 }
+
+cc_prebuilt_binary {
+    name: "aw882xx_cali",
+    shared_libs: ["liblog"],
+    srcs: [
+        "tuxera/aw882xx_cali"
+    ],
+    symlinks: [
+        "aw882xx_cali"
+    ],
+}
