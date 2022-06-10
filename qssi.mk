@@ -130,7 +130,7 @@ PRODUCT_EXTRA_VNDK_VERSIONS := 30
 ifeq ($(TARGET_BUILD_VARIANT),user)
 PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security_release/releasekey
 else
-PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
+PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security_release/releasekey
 endif
 
 #Initial bringup flags
