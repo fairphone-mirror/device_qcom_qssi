@@ -177,6 +177,8 @@ ro.config.double_lightsensor=true
 
 ro.com.google.clientidbase=android-alcatel
 
+ro.oem.key1=fp4s_client_1
+
 #Modify begin by shaopan.tang 2021-06-01 [FP4-429]vowifi not work
 persist.vendor.data.iwlan.enable=true
 
