@@ -263,6 +263,9 @@ endif
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
 
+#aw882xx cali file
+PRODUCT_PACKAGES += aw882xx_cali
+
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE:=true
 
 
