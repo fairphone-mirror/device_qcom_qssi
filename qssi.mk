@@ -182,6 +182,8 @@ PRODUCT_HOST_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
+PRODUCT_PACKAGES += libtctcameraalgo_jni.tct
+
 #Healthd packages
 PRODUCT_PACKAGES += \
     android.hardware.health@1.0-impl \
