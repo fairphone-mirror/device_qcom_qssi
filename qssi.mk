@@ -231,6 +231,9 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_PACKAGES += \
     android.hardware.usb@1.0-service
 
+#MMITest
+PRODUCT_PACKAGES += MMITest
+
 #PASR HAL and APP
 PRODUCT_PACKAGES += \
     vendor.qti.power.pasrmanager@1.0-service \
