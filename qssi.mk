@@ -308,3 +308,5 @@ endif
 ###################################################################################
 $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 ###################################################################################
+
+$(call inherit-product, device/t2m/common/qssi.mk)
