@@ -234,6 +234,13 @@ PRODUCT_PACKAGES += \
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+ifeq ($(TARGET_BUILD_MMITEST),false)
+PRODUCT_COPY_FILES += \
+frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml 
+
+PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
+endif
+
 #PASR HAL and APP
 PRODUCT_PACKAGES += \
     vendor.qti.power.pasrmanager@1.0-service \
