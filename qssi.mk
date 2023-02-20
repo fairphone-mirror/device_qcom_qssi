@@ -288,6 +288,13 @@ endif
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
 
+#Enable sysrilcmd
+PRODUCT_PACKAGES += \
+		    qcrilhook \
+		    qcrilhook.xml \
+		    sysrilcmd \
+		    sysrilcmd.xml
+
 #aw882xx cali file
 PRODUCT_PACKAGES += aw882xx_cali
 
