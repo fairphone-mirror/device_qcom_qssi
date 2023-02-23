@@ -174,6 +174,13 @@ PRODUCT_PACKAGES += \
 DEVICE_FRAMEWORK_MANIFEST_FILE := device/qcom/qssi/framework_manifest.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/qcom/opensource/core-utils/vendor_framework_compatibility_matrix.xml
 
+#if defined(PXLW_IRIS)
+-include vendor/pixelworks/libirisservice/config/pixelworks_iris.mk
+ifeq ($(BOARD_HAS_PXLW_IRIS), true)
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += vendor/pixelworks/interfaces/vendor_framework_compatibility_matrix.xml
+endif
+#endif /* defined(PXLW_IRIS) */
+
 #audio related module
 PRODUCT_PACKAGES += libvolumelistener
 
