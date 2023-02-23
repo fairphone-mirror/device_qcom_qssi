@@ -138,10 +138,10 @@ ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 
 #Expose aux camera for below packages
-vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.fp5.camera
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.fp5.camera,com.fp5.mtf,com.fp5.verifytool,com.android.mmi
 
 #Add snapcam in privapp list
-persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.fp5.camera
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.fp5.camera,com.fp5.mtf,com.fp5.verifytool,com.android.mmi
 
 #enable IZat OptInApp overlay
 persist.vendor.overlay.izat.optin=rro
