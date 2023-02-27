@@ -329,6 +329,9 @@ $(call inherit-product, vendor/partner_gms/products/gms.mk)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
+PRODUCT_PACKAGES += \
+      smcd \
+      OneTouchFeedback
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
