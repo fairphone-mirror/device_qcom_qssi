@@ -344,6 +344,9 @@ else
 PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
 endif
 
+PRODUCT_PACKAGES += \
+      smcd \
+      OneTouchFeedback
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
