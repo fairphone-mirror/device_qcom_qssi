@@ -296,6 +296,15 @@ PRODUCT_PACKAGES += \
 		    sysrilcmd \
 		    sysrilcmd.xml
 
+ifeq ($(TARGET_BUILD_MMITEST),true)
+PRODUCT_PACKAGES += Robust \
+     robustd \
+     memtester \
+     libwifi_robust_jni \
+     libwifitestmodejni \
+     TctWlanTestMode
+endif
+
 #aw882xx cali file
 PRODUCT_PACKAGES += aw882xx_cali
 PRODUCT_PACKAGES += FPCamera
