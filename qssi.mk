@@ -359,6 +359,9 @@ endif
 PRODUCT_PACKAGES += \
       smcd \
       OneTouchFeedback
+
+PRODUCT_PACKAGES += WallpaperPicker
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
