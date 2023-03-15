@@ -302,6 +302,9 @@ PRODUCT_PACKAGES += \
 		    sysrilcmd \
 		    sysrilcmd.xml
 
+PRODUCT_PACKAGES += EuiccOverlay
+PRODUCT_PACKAGES += SetupWizardOverlay
+
 ifeq ($(TARGET_BUILD_MMITEST),true)
 PRODUCT_PACKAGES += Robust \
      robustd \
@@ -376,3 +379,7 @@ $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 ###################################################################################
 
 $(call inherit-product, device/t2m/common/qssi.mk)
+
+$(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
+
+
