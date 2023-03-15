@@ -217,6 +217,10 @@ PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-impl
 # Enable binderized camera HAL
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service_64
 
+# default permissions
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/default-permissions-cameratct.xml:system_ext/etc/default-permissions/default-permissions-cameratct.xml
+
 
 # Context hub HAL
 PRODUCT_PACKAGES += \
