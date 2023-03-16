@@ -377,6 +377,9 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += WallpaperPicker
 
+PRODUCT_COPY_FILES += \
+      device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
