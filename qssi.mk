@@ -361,7 +361,7 @@ endif
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 ifeq ($(TARGET_BUILD_MMITEST),false)
-$(call inherit-product, vendor/partner_gms/products/gms.mk)
+$(call inherit-product, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
