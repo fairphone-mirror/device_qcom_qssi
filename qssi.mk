@@ -369,6 +369,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += ThemePicker
 
+PRODUCT_PACKAGES += FaceUnlock
+
 PRODUCT_COPY_FILES += \
       device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
 
