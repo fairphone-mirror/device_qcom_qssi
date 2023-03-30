@@ -364,7 +364,8 @@ endif
 
 PRODUCT_PACKAGES += \
       smcd \
-      OneTouchFeedback
+      OneTouchFeedback \
+      privapp_permissions_onetouchfeedback
 
 PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += ThemePicker
