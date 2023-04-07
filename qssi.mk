@@ -205,6 +205,10 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/qcom/qssi/pxlw/vendor_frame
 #audio related module
 PRODUCT_PACKAGES += libvolumelistener
 
+
+#PlayAutoInstallStub
+PRODUCT_PACKAGES += PlayAutoInstallStub
+
 # Display/Graphics
 PRODUCT_PACKAGES += \
     android.hardware.configstore@1.0-service \
