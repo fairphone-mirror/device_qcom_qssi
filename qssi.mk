@@ -303,6 +303,10 @@ DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
 
 
+#+ FP5-564. Disable Android's rescue party. liquan.zhou.t2m. 20230412
+PRODUCT_SYSTEM_EXT_PROPERTIES += persist.sys.disable_rescue=true
+#- FP5-564. Disable Android's rescue party. liquan.zhou.t2m. 20230412
+
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
 
