@@ -402,6 +402,8 @@ PRODUCT_PACKAGES += FaceUnlock
 
 PRODUCT_PACKAGES += MyFairPhone
 
+PRODUCT_PACKAGES += FairphoneActivator
+
 PRODUCT_COPY_FILES += \
       device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
 
