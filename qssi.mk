@@ -384,11 +384,11 @@ $(call inherit-product, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
 $(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
-ifeq ($(TARGET_BUILD_VARIANT),user)
+#ifeq ($(TARGET_BUILD_VARIANT),user)
 PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security_release/releasekey
-else
-PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
-endif
+#else
+#PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
+#endif
 
 PRODUCT_PACKAGES += \
       smcd \
