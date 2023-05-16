@@ -170,7 +170,7 @@ arm64.memtag.process.system_server=off
 # Disable blur on app launch
 ro.launcher.blur.appLaunch=0
 
-ro.oem.key=fp5_clientid
+ro.oem.key1=fp5_clientid
 
 #open one handed mode
 ro.support_one_handed_mode=true
