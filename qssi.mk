@@ -303,6 +303,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
+#ThemePicker permissions
+PRODUCT_COPY_FILES +=\
+device/qcom/qssi/privapp-permissions-wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-wallpaper.xml
+
 #PRODUCT_COPY_FILES += \
    #device/qcom/qssi/aw882xx_cali:system/bin/aw882xx_cali
 
@@ -360,6 +364,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_basel
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
 
 PRODUCT_PACKAGES += WallpaperPicker
+PRODUCT_PACKAGES += ThemePicker
 PRODUCT_PACKAGES += FPCamera
 PRODUCT_PACKAGES += PlayAutoInstallStub
 PRODUCT_PACKAGES += MyFairPhone
