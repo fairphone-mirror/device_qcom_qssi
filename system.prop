@@ -182,3 +182,5 @@ masterclear.allow_retain_esim_profiles_after_fdr=1
 oem_trusted_authority=com.android.camera.custom.cameramoduleprovider
 oem_trusted_certificate=514A3D615EFAA1DD2F38C6C50EBADD21B9ECEF1F
 
+#add client id base
+ro.com.google.clientidbase=android-alcatel
