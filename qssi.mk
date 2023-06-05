@@ -398,7 +398,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += ThemePicker
 
-PRODUCT_PACKAGES += FaceUnlock
+PRODUCT_PACKAGES += \
+      libulk_ancbase \
+      libFaceDetectCA \
+      libanc_faceid \
+      libanc_faceid_jni
 
 PRODUCT_PACKAGES += MyFairPhone
 
