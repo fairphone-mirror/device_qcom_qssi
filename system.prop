@@ -187,3 +187,7 @@ ro.com.google.lens.oem_camera_package=com.fp5.camera
 
 #add client id base
 ro.com.google.clientidbase=android-alcatel
+
+#Modify by shaopan.tang 2023-06-05 FP5-1550 Not allow to active esim profile when exceed 5
+vendor.t2m.maxprofiles=5
+
