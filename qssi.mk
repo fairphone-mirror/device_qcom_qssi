@@ -412,6 +412,9 @@ PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
 PRODUCT_COPY_FILES += \
       device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
 
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/default-permissions-fp5.xml:system_ext/etc/default-permissions/default-permissions-fp5.xml
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
