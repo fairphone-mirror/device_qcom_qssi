@@ -225,6 +225,9 @@ PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service_64
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/default-permissions-cameratct.xml:system_ext/etc/default-permissions/default-permissions-cameratct.xml
 
+# default permissions for wallpaper
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/default-permissions-wallpaper.xml:system_ext/etc/default-permissions/default-permissions-wallpaper.xml
 
 # Context hub HAL
 PRODUCT_PACKAGES += \
