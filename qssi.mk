@@ -420,4 +420,5 @@ $(call inherit-product, device/t2m/common/qssi.mk)
 
 $(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
 
-
+# Enable support for APEX updates
+$(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
