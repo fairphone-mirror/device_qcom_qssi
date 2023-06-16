@@ -1,61 +1,61 @@
-on property:persist.ril.sim.mcc.mnc=27601
+on property:persist.radio.sim.mcc.mnc=27601
 setprop ro.oem.key2 FP5_ClientID_DT_AL
 
-on property:persist.ril.sim.mcc.mnc=23203
+on property:persist.radio.sim.mcc.mnc=23203
 setprop ro.oem.key2 FP5_ClientID_DT_AT
 
-on property:persist.ril.sim.mcc.mnc=23207
+on property:persist.radio.sim.mcc.mnc=23207
 setprop ro.oem.key2 FP5_ClientID_DT_AT
 
-on property:persist.ril.sim.mcc.mnc=23001
+on property:persist.radio.sim.mcc.mnc=23001
     setprop ro.oem.key2 FP5_ClientID_DT_CZ 
 
-on property:persist.ril.sim.mcc.mnc=26201
+on property:persist.radio.sim.mcc.mnc=26201
     setprop ro.oem.key2 FP5_ClientID_DT_DE
 
-on property:persist.ril.sim.mcc.mnc=26206
+on property:persist.radio.sim.mcc.mnc=26206
     setprop ro.oem.key2 FP5_ClientID_DT_DE
 
-on property:persist.ril.sim.mcc.mnc=20201
+on property:persist.radio.sim.mcc.mnc=20201
     setprop ro.oem.key2 FP5_ClientID_DT_GR
 
-on property:persist.ril.sim.mcc.mnc=21901
+on property:persist.radio.sim.mcc.mnc=21901
     setprop ro.oem.key2 FP5_ClientID_DT_HR
 
-on property:persist.ril.sim.mcc.mnc=21920
+on property:persist.radio.sim.mcc.mnc=21920
     setprop ro.oem.key2 FP5_ClientID_DT_HR
 
-on property:persist.ril.sim.mcc.mnc=21630
+on property:persist.radio.sim.mcc.mnc=21630
     setprop ro.oem.key2 FP5_ClientID_DT_HU
 
-on property:persist.ril.sim.mcc.mnc=29702
+on property:persist.radio.sim.mcc.mnc=29702
     setprop ro.oem.key2 FP5_ClientID_DT_ME
 
-on property:persist.ril.sim.mcc.mnc=29401
+on property:persist.radio.sim.mcc.mnc=29401
     setprop ro.oem.key2 FP5_ClientID_DT_MK
 
-on property:persist.ril.sim.mcc.mnc=20416
+on property:persist.radio.sim.mcc.mnc=20416
     setprop ro.oem.key2 FP5_ClientID_DT_NL
 
-on property:persist.ril.sim.mcc.mnc=26002
+on property:persist.radio.sim.mcc.mnc=26002
     setprop ro.oem.key2 FP5_ClientID_DT_PL
 
-on property:persist.ril.sim.mcc.mnc=22603
+on property:persist.radio.sim.mcc.mnc=22603
     setprop ro.oem.key2 FP5_ClientID_DT_RO
 
-on property:persist.ril.sim.mcc.mnc=22606
+on property:persist.radio.sim.mcc.mnc=22606
     setprop ro.oem.key2 FP5_ClientID_DT_RO
 
-on property:persist.ril.sim.mcc.mnc=23102
+on property:persist.radio.sim.mcc.mnc=23102
     setprop ro.oem.key2 FP5_ClientID_DT_SK
 
-on property:persist.ril.sim.mcc.mnc=20610
+on property:persist.radio.sim.mcc.mnc=20610
     setprop ro.oem.key2 FP5_ClientID_Orange_BE
 
-on property:persist.ril.sim.mcc.mnc=21403
+on property:persist.radio.sim.mcc.mnc=21403
     setprop ro.oem.key2 FP5_ClientID_Orange_ES 
 
-on property:persist.ril.sim.mcc.mnc=20801
+on property:persist.radio.sim.mcc.mnc=20801
     setprop ro.oem.key2 FP5_ClientID_Orange_FR
 
 
