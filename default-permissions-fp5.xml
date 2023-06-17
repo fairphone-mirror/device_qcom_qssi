@@ -46,4 +46,8 @@ applications that come with the platform
         <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
     </exception>
 
+    <exception package="com.orange.update">
+        <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
+    </exception>
+
 </exceptions>
