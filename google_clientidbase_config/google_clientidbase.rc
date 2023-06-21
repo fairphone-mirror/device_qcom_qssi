@@ -1,6 +1,3 @@
-on property:persist.radio.sim.mcc.mnc=27601
-setprop ro.oem.key2 FP5_ClientID_DT_AL
-
 on property:persist.radio.sim.mcc.mnc=23203
 setprop ro.oem.key2 FP5_ClientID_DT_AT
 
@@ -16,38 +13,8 @@ on property:persist.radio.sim.mcc.mnc=26201
 on property:persist.radio.sim.mcc.mnc=26206
     setprop ro.oem.key2 FP5_ClientID_DT_DE
 
-on property:persist.radio.sim.mcc.mnc=20201
-    setprop ro.oem.key2 FP5_ClientID_DT_GR
-
-on property:persist.radio.sim.mcc.mnc=21901
-    setprop ro.oem.key2 FP5_ClientID_DT_HR
-
-on property:persist.radio.sim.mcc.mnc=21920
-    setprop ro.oem.key2 FP5_ClientID_DT_HR
-
-on property:persist.radio.sim.mcc.mnc=21630
-    setprop ro.oem.key2 FP5_ClientID_DT_HU
-
-on property:persist.radio.sim.mcc.mnc=29702
-    setprop ro.oem.key2 FP5_ClientID_DT_ME
-
-on property:persist.radio.sim.mcc.mnc=29401
-    setprop ro.oem.key2 FP5_ClientID_DT_MK
-
-on property:persist.radio.sim.mcc.mnc=20416
-    setprop ro.oem.key2 FP5_ClientID_DT_NL
-
 on property:persist.radio.sim.mcc.mnc=26002
     setprop ro.oem.key2 FP5_ClientID_DT_PL
-
-on property:persist.radio.sim.mcc.mnc=22603
-    setprop ro.oem.key2 FP5_ClientID_DT_RO
-
-on property:persist.radio.sim.mcc.mnc=22606
-    setprop ro.oem.key2 FP5_ClientID_DT_RO
-
-on property:persist.radio.sim.mcc.mnc=23102
-    setprop ro.oem.key2 FP5_ClientID_DT_SK
 
 on property:persist.radio.sim.mcc.mnc=20610
     setprop ro.oem.key2 FP5_ClientID_Orange_BE
@@ -57,6 +24,30 @@ on property:persist.radio.sim.mcc.mnc=21403
 
 on property:persist.radio.sim.mcc.mnc=20801
     setprop ro.oem.key2 FP5_ClientID_Orange_FR
+
+on property:persist.radio.sim.mcc.mnc=20404
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_NL
+
+on property:persist.radio.sim.mcc.mnc=23407
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_UK
+
+on property:persist.radio.sim.mcc.mnc=23415
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_UK
+
+on property:persist.radio.sim.mcc.mnc=23591
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_UK
+
+on property:persist.radio.sim.mcc.mnc=23592
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_UK
+
+on property:persist.radio.sim.mcc.mnc=26202
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_DE
+
+on property:persist.radio.sim.mcc.mnc=26204
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_DE
+
+on property:persist.radio.sim.mcc.mnc=26209
+    setprop ro.oem.key2 FP5_ClientID_Vodafone_DE
 
 
 
