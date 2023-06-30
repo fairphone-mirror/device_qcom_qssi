@@ -191,3 +191,6 @@ ro.com.google.clientidbase=android-alcatel
 #Modify by shaopan.tang 2023-06-05 FP5-1550 Not allow to active esim profile when exceed 5
 vendor.t2m.maxprofiles=5
 
+#Modify by renjie.zhang  [FP4-2125][GCF_FT]F51_3 IPv6 Privacy Extension verification
+persist.vendor.data.profile_update=true
+
