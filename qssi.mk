@@ -314,6 +314,7 @@ PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
+PRODUCT_PACKAGE_OVERLAYS += device/qcom/qssi/fairphone/overlay
 
 
 #+ FP5-564. Disable Android's rescue party. liquan.zhou.t2m. 20230412
