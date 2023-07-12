@@ -76,8 +76,13 @@ PRODUCT_BUILD_PRODUCT_IMAGE := true
 PRODUCT_BUILD_SUPER_PARTITION := false
 PRODUCT_BUILD_RAMDISK_IMAGE := true
 BOARD_AVB_VBMETA_SYSTEM := system system_ext product
-BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := external/avb/test/data/releasekey_rsa4096.pem
-BOARD_AVB_VBMETA_SYSTEM_ALGORITHM := SHA256_RSA4096
+ifeq ($(BUILD_WITH_RELEASEKEY),true)
+  BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := vendor/tct/release-keys/avbkey/releasekey_rsa4096.pem
+  BOARD_AVB_VBMETA_SYSTEM_ALGORITHM := SHA256_RSA4096
+else
+  BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
+  BOARD_AVB_VBMETA_SYSTEM_ALGORITHM := SHA256_RSA2048
+endif
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := $(PLATFORM_SECURITY_PATCH_TIMESTAMP)
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX_LOCATION := 2
 endif
@@ -388,11 +393,11 @@ ifeq ($(TARGET_BUILD_MMITEST),false)
 #$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 endif
 
-#ifeq ($(TARGET_BUILD_VARIANT),user)
-PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security_release/releasekey
-#else
-#PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
-#endif
+ifeq ($(BUILD_WITH_RELEASEKEY),true)
+  PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/tct/release-keys/certificate/releasekey
+else
+  PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
+endif
 
 PRODUCT_PACKAGES += \
       smcd \
