@@ -18,12 +18,15 @@ on property:persist.radio.sim.mcc.mnc=26002
 
 on property:persist.radio.sim.mcc.mnc=20610
     setprop ro.oem.key2 FP5_ClientID_Orange_BE
+    setprop ro.product.brand1 orange
 
 on property:persist.radio.sim.mcc.mnc=21403
-    setprop ro.oem.key2 FP5_ClientID_Orange_ES 
+    setprop ro.oem.key2 FP5_ClientID_Orange_ES
+    setprop ro.product.brand1 orange
 
 on property:persist.radio.sim.mcc.mnc=20801
     setprop ro.oem.key2 FP5_ClientID_Orange_FR
+    setprop ro.product.brand1 orange
 
 on property:persist.radio.sim.mcc.mnc=20404
     setprop ro.oem.key2 FP5_ClientID_Vodafone_NL
