@@ -402,6 +402,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += WallpaperPicker
 PRODUCT_PACKAGES += ThemePicker
 
+PRODUCT_PACKAGES += FAIRPHONE.html.gz
+PRODUCT_PACKAGES += FAIRPHONE.png
+
 PRODUCT_PACKAGES += \
       libulk_ancbase \
       libFaceDetectCA \
