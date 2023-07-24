@@ -326,6 +326,9 @@ DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 PRODUCT_PACKAGES += FairphoneActivator
 PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
 
+PRODUCT_PACKAGES += FAIRPHONE.html.gz
+PRODUCT_PACKAGES += FAIRPHONE.png
+
 #Enable vndk-sp Libraries
 PRODUCT_PACKAGES += vndk_package
 
