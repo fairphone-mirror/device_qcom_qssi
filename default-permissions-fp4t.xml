@@ -46,6 +46,10 @@ applications that come with the platform
         <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
     </exception>
 
+    <exception package="com.orange.update">
+        <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
+    </exception>
+
     <exception package="com.android.wallpaper">
       <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="false"/>
     </exception>
