@@ -44,7 +44,6 @@ BUILD_IMAGE_STANDALONE_SCRIPT := build_image_standalone.py
 BUILD_IMAGE_STANDALONE_SCRIPT_PATH := vendor/qcom/opensource/core-utils/build/$(BUILD_IMAGE_STANDALONE_SCRIPT)
 INTERNAL_BUILDTOOLS_PACKAGE_FILES := \
   build/make/target/product/security \
-  build/make/target/product/security_release \
   vendor/qcom/opensource/core-utils/build/build.sh \
   $(BUILD_IMAGE_STANDALONE_SCRIPT_PATH)
 
