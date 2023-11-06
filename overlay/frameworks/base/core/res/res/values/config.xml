@@ -36,5 +36,8 @@
        <item>"wigig0"</item>
        <item>"wifi_br0"</item>
    </string-array>
-
+    <!-- Whether this device is supporting the software microphone toggle -->
+    <bool name="config_supportsMicToggle">true</bool>
+    <!-- Whether this device is supporting the camera toggle -->
+    <bool name="config_supportsCamToggle">true</bool>
 </resources>
