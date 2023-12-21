@@ -206,6 +206,9 @@ PRODUCT_HOST_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
+# Add by ancheng for camera 20231019
+PRODUCT_PACKAGES += libtctcameraalgo_jni.tct
+
 #Healthd packages
 PRODUCT_PACKAGES += \
     android.hardware.health@1.0-impl \
@@ -313,6 +316,11 @@ device/qcom/qssi/privapp-permissions-wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)
 #zxz add for qnovo qns 3rd part charge algorithm service
 #PRODUCT_COPY_FILES += \
     #device/qcom/lito/fp4/qnovo/qns:system/bin/qns
+
+#Begin added by shounanyang on 20230117
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/public.libraries-tct.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-tct.txt
+#End added by shounanyang on 20230117
 
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
