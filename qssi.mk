@@ -402,8 +402,13 @@ endif
 ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
 PRODUCT_PACKAGES += \
       smcd \
-      OneTouchFeedback \
       privapp_permissions_onetouchfeedback
+endif
+
+ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
+PRODUCT_PACKAGES += OneTouchFeedback
+else
+PRODUCT_PACKAGES += OneTouchFeedback_stub
 endif
 
 PRODUCT_PACKAGES += WallpaperPicker
