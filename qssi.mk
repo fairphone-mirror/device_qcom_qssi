@@ -399,11 +399,9 @@ else
   PRODUCT_DEFAULT_DEV_CERTIFICATE := build/make/target/product/security/testkey
 endif
 
-ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
 PRODUCT_PACKAGES += \
       smcd \
       privapp_permissions_onetouchfeedback
-endif
 
 ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
 PRODUCT_PACKAGES += OneTouchFeedback
