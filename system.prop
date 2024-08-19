@@ -197,3 +197,4 @@ persist.vendor.data.profile_update=true
 #Modify by Xijun.Zhang,FP5-1339,2023/06/30
 persist.st_nfc_ignore_modem=1
 
+ro.audio.monitorRotation=true
