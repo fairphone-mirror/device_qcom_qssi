@@ -445,4 +445,8 @@ $(call inherit-product, device/t2m/common/qssi.mk)
 
 $(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
 
-
+# Install a copy of the debug policy to the system_ext partition, and allow
+# init-second-stage to load debug policy from system_ext.
+# This option is only meant to be set by compliance GSI targets.
+PRODUCT_INSTALL_DEBUG_POLICY_TO_SYSTEM_EXT := true
+PRODUCT_PACKAGES += system_ext_userdebug_plat_sepolicy.cil
