@@ -50,4 +50,9 @@ applications that come with the platform
         <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
     </exception>
 
+    <exception package="com.fairphone.myfairphone">
+        <permission name="android.permission.POST_NOTIFICATIONS" whitelisted="true" />
+        <permission name="android.permission.SYSTEM_ALERT_WINDOW" whitelisted="true"/>
+    </exception>
+
 </exceptions>
