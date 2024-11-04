@@ -165,3 +165,6 @@ arm64.memtag.process.system_server=off
 
 # Disable blur on app launch
 ro.launcher.blur.appLaunch=0
+
+#open one handed mode
+ro.support_one_handed_mode=true
