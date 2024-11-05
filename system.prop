@@ -168,3 +168,7 @@ ro.launcher.blur.appLaunch=0
 
 #open one handed mode
 ro.support_one_handed_mode=true
+
+#Modify by shaopan.tang 2021-07-21 [FP4-1539]esim removed after factory reset
+masterclear.allow_retain_esim_profiles_after_fdr=1
+
