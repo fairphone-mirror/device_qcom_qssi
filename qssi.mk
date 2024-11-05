@@ -195,6 +195,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/qcom/opensource/core-utils/
 #audio related module
 PRODUCT_PACKAGES += libvolumelistener
 
+#MMITest
+PRODUCT_PACKAGES += MMITest
+
 # Display/Graphics
 PRODUCT_PACKAGES += \
     android.hardware.configstore@1.0-service \
