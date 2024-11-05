@@ -277,6 +277,16 @@ else
 AUDIO_FEATURE_ENABLED_DLKM := false
 endif
 
+PRODUCT_PACKAGES += \
+      smcd \
+      privapp_permissions_onetouchfeedback
+
+ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
+PRODUCT_PACKAGES += OneTouchFeedback
+else
+PRODUCT_PACKAGES += OneTouchFeedback_stub
+endif
+
 # Enable virtual A/B compression
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_baseline.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
