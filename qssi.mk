@@ -195,6 +195,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/qcom/opensource/core-utils/
 #audio related module
 PRODUCT_PACKAGES += libvolumelistener
 
+#PlayAutoInstallStub
+PRODUCT_PACKAGES += PlayAutoInstallStub
+
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
