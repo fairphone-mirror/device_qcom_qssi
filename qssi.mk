@@ -213,6 +213,13 @@ PRODUCT_PACKAGES += PlayAutoInstallStub
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+#Enable sysrilcmd
+PRODUCT_PACKAGES += \
+                    qcrilhook \
+                    qcrilhook.xml \
+                    sysrilcmd \
+                    sysrilcmd.xml
+
 # Display/Graphics
 PRODUCT_PACKAGES += \
     android.hardware.configstore@1.0-service \
