@@ -47,7 +47,7 @@ ifeq ($(BUILD_WITH_RELEASEKEY),true)
 else
   INTERNAL_BUILDTOOLS_PACKAGE_FILES := build/make/target/product/security
 endif
-INTERNAL_BUILDTOOLS_PACKAGE_FILES := \
+INTERNAL_BUILDTOOLS_PACKAGE_FILES += \
   vendor/qcom/opensource/core-utils/build/build.sh \
   $(BUILD_IMAGE_STANDALONE_SCRIPT_PATH)
 
