@@ -220,6 +220,9 @@ PRODUCT_PACKAGES += \
                     sysrilcmd \
                     sysrilcmd.xml
 
+PRODUCT_PACKAGES += EuiccOverlay
+PRODUCT_PACKAGES += SetupWizardOverlay
+
 # Display/Graphics
 PRODUCT_PACKAGES += \
     android.hardware.configstore@1.0-service \
@@ -342,4 +345,7 @@ $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
 
 #CustomerCarrierConfig
 $(call inherit-product-if-exists, vendor/tct/source/apps/CustomerCarrierConfig/Customer_Carrier.mk)
+
+$(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
+
 
