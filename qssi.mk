@@ -216,12 +216,10 @@ PRODUCT_PACKAGES += PlayAutoInstallStub
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
-ifeq ($(TARGET_BUILD_MMITEST),false)
 PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
 
 PRODUCT_PACKAGES += EuiccGoogle T2mEuiccOverlay
-endif
 
 #Enable sysrilcmd
 PRODUCT_PACKAGES += \
