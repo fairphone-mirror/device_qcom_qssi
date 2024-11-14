@@ -22,6 +22,17 @@ soong_config_string_variable {
     values: ["aosp", "qva"],
 }
 
+cc_prebuilt_binary {
+    name: "aw882xx_cali",
+    shared_libs: ["liblog"],
+    srcs: [
+        "aw882xx/aw882xx_cali"
+    ],
+    symlinks: [
+        "aw882xx_cali"
+    ],
+}
+
 
 // Define a soong config module type to determine BREDR vs BT advance audio configuration
 soong_config_module_type {

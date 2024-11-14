@@ -216,6 +216,12 @@ PRODUCT_PACKAGES += PlayAutoInstallStub
 #MMITest
 PRODUCT_PACKAGES += MMITest
 
+#aw882xx cali file
+PRODUCT_PACKAGES += aw882xx_cali
+
+#tp rawdata
+PRODUCT_PACKAGES += TpRawdata
+
 PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.telephony.euicc.xml:system/etc/permissions/android.hardware.telephony.euicc.xml
 
