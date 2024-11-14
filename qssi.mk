@@ -299,6 +299,10 @@ PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
+#Disable Android's rescue party on userdebug build.
+ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
+    PRODUCT_SYSTEM_EXT_PROPERTIES += persist.sys.disable_rescue=true
+endif
 
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE:=true
 
