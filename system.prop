@@ -179,3 +179,4 @@ masterclear.allow_retain_esim_profiles_after_fdr=1
 #Modify by renjie.zhang  [FP4-2125][GCF_FT]F51_3 IPv6 Privacy Extension verification
 persist.vendor.data.profile_update=true
 
+ro.audio.monitorRotation=true
