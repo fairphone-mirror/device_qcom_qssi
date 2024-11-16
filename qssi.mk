@@ -212,7 +212,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/qcom/opensource/core-utils/
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/qcom/qssi/pxlw/vendor_framework_compatibility_matrix.xml
 
 $(call inherit-product, vendor/partner_gms/products/gms_eea_v2_type4c.mk)
-$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
+#$(call inherit-product-if-exists, vendor/partner_modules/build/mainline_modules.mk)
 
 #audio related module
 PRODUCT_PACKAGES += libvolumelistener
