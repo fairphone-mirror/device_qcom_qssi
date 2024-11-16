@@ -187,6 +187,8 @@ PRODUCT_HOST_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
+PRODUCT_PACKAGES += libtctcameraalgo_jni.tct
+
 PRODUCT_PACKAGES += \
     libulk_ancbase \
     libFaceDetectCA \
@@ -288,6 +290,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/qssi/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
+#Begin added by shounanyang on 20230117
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/public.libraries-tct.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-tct.txt
+#End added by shounanyang on 20230117
+
+
 #Iris
 PRODUCT_PACKAGES += Iris
 
@@ -299,6 +307,8 @@ PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
+PRODUCT_PACKAGES += FPCamera
+
 #Disable Android's rescue party on userdebug build.
 ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
     PRODUCT_SYSTEM_EXT_PROPERTIES += persist.sys.disable_rescue=true
