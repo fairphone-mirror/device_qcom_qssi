@@ -357,6 +357,8 @@ endif
 PRODUCT_PACKAGES += FAIRPHONE.html.gz
 PRODUCT_PACKAGES += FAIRPHONE.png
 
+PRODUCT_PACKAGES += MyFairPhone
+
 # Enable virtual A/B compression
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_baseline.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
