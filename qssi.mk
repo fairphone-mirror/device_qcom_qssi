@@ -359,6 +359,9 @@ PRODUCT_PACKAGES += FAIRPHONE.png
 
 PRODUCT_PACKAGES += MyFairPhone
 
+PRODUCT_COPY_FILES += \
+      device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
+
 # Enable virtual A/B compression
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_baseline.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
