@@ -187,3 +187,6 @@ oem_trusted_certificate=514A3D615EFAA1DD2F38C6C50EBADD21B9ECEF1F
 
 #Enable google lens for fp5 camera
 ro.com.google.lens.oem_camera_package=com.fp5.camera
+
+#add client id base
+ro.com.google.clientidbase=android-alcatel
