@@ -359,6 +359,8 @@ PRODUCT_PACKAGES += FAIRPHONE.png
 
 PRODUCT_PACKAGES += MyFairPhone
 
+PRODUCT_COPY_FILES += device/qcom/qssi/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
+
 PRODUCT_COPY_FILES += \
       device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
 
