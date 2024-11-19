@@ -300,9 +300,15 @@ PRODUCT_COPY_FILES += \
     device/qcom/qssi/public.libraries-tct.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-tct.txt
 #End added by shounanyang on 20230117
 
+#ThemePicker permissions
+PRODUCT_COPY_FILES +=\
+device/qcom/qssi/privapp-permissions-wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-wallpaper.xml
 
 #Iris
 PRODUCT_PACKAGES += Iris
+#ThemePicker
+PRODUCT_PACKAGES += ThemePicker
+PRODUCT_PACKAGES += ThemesStub
 
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
