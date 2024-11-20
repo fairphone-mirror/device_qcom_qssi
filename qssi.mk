@@ -364,6 +364,8 @@ PRODUCT_PACKAGES += FAIRPHONE.html.gz
 PRODUCT_PACKAGES += FAIRPHONE.png
 
 PRODUCT_PACKAGES += MyFairPhone
+PRODUCT_PACKAGES += FairphoneActivator
+PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
 
 PRODUCT_COPY_FILES += device/qcom/qssi/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
 
