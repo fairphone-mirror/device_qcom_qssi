@@ -310,6 +310,7 @@ PRODUCT_PACKAGES += Iris
 #ThemePicker
 PRODUCT_PACKAGES += ThemePicker
 PRODUCT_PACKAGES += ThemesStub
+PRODUCT_PACKAGES += WallpaperPicker
 
 #Enable full treble flag
 PRODUCT_FULL_TREBLE_OVERRIDE := true
