@@ -373,6 +373,9 @@ PRODUCT_COPY_FILES += device/qcom/qssi/google_clientidbase_config/google_clienti
 PRODUCT_COPY_FILES += \
       device/qcom/qssi/splash/bootanimation.zip:system/media/bootanimation.zip
 
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/default-permissions-fp5.xml:system_ext/etc/default-permissions/default-permissions-fp5.xml
+
 # Enable virtual A/B compression
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/android_t_baseline.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := gz
