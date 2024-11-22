@@ -196,7 +196,6 @@ endif
 PRODUCT_PACKAGES += libtctcameraalgo_jni.tct
 
 PRODUCT_PACKAGES += \
-    libulk_ancbase \
     libFaceDetectCA \
     libanc_faceid \
     libanc_faceid_jni
