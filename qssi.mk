@@ -304,6 +304,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES +=\
 device/qcom/qssi/privapp-permissions-wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-wallpaper.xml
 
+# default permissions for wallpaper
+PRODUCT_COPY_FILES += \
+    device/qcom/qssi/default-permissions-wallpaper.xml:system_ext/etc/default-permissions/default-permissions-wallpaper.xml
+
 #Iris
 PRODUCT_PACKAGES += Iris
 #ThemePicker
