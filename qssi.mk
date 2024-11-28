@@ -372,6 +372,11 @@ PRODUCT_PACKAGES += MyFairPhone
 PRODUCT_PACKAGES += FairphoneActivator
 PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
 
+ifeq ($(RELEASE_AVATAR_PICKER_APP),true)
+  PRODUCT_PACKAGES += \
+    AvatarPicker
+endif
+
 PRODUCT_COPY_FILES += device/qcom/qssi/google_clientidbase_config/google_clientidbase.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/google_clientidbase.rc
 
 PRODUCT_COPY_FILES += \
