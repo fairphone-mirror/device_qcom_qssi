@@ -292,6 +292,10 @@ PRODUCT_PACKAGES += initial-package-stopped-states-aosp.xml
 # Enable support for APEX updates
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
+
+#CustomerCarrierConfig
+$(call inherit-product-if-exists, vendor/tct/source/apps/CustomerCarrierConfig/Customer_Carrier.mk)
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
