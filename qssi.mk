@@ -447,3 +447,6 @@ $(call inherit-product-if-exists, vendor/customer_carrier/customer_carrier.mk)
 # This option is only meant to be set by compliance GSI targets.
 PRODUCT_INSTALL_DEBUG_POLICY_TO_SYSTEM_EXT := true
 PRODUCT_PACKAGES += system_ext_userdebug_plat_sepolicy.cil
+
+# Inherit the proprietary setup
+$(call inherit-product, device/fairphone/fp5-proprietary/device-vendor.mk)
