@@ -332,6 +332,8 @@ DEVICE_PACKAGE_OVERLAYS += device/qcom/qssi/overlay
 endif
 PRODUCT_PACKAGES += FPCamera
 
+PRODUCT_PACKAGES += fpconfig_util
+
 #Disable Android's rescue party on userdebug build.
 ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
     PRODUCT_SYSTEM_EXT_PROPERTIES += persist.sys.disable_rescue=true
