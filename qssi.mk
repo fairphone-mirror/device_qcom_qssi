@@ -422,6 +422,7 @@ PRODUCT_PACKAGES += \
       libanc_faceid_jni
 
 PRODUCT_PACKAGES += MyFairPhone
+PRODUCT_PACKAGES += FairphoneSetupWizard
 
 PRODUCT_PACKAGES += FairphoneActivator
 PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
