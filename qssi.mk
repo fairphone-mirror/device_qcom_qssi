@@ -293,7 +293,7 @@ PRODUCT_PACKAGES += \
 # Enable allowlist for several aosp packages that should not be scanned in a "stopped" state
 # Some CTS test case failed after enabling feature config_stopSystemPackagesByDefault
 PRODUCT_PACKAGES += initial-package-stopped-states-aosp.xml
-
+PRODUCT_PACKAGES += FPCamera
 # Enable support for APEX updates
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
