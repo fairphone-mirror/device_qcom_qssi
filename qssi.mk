@@ -378,6 +378,7 @@ PRODUCT_PACKAGES += FAIRPHONE.html.gz
 PRODUCT_PACKAGES += FAIRPHONE.png
 
 PRODUCT_PACKAGES += MyFairPhone
+PRODUCT_PACKAGES += FairphoneSetupWizard
 PRODUCT_PACKAGES += FairphoneActivator
 PRODUCT_PACKAGES += privapp_permissions_FairphoneActivator
 
