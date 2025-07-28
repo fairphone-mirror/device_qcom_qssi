@@ -7,6 +7,8 @@ TARGET_BOOTLOADER_BOARD_NAME := qssi
 # Opt out of 16K alignment changes
 PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 4096
 
+BOARD_HAVE_BLUETOOTH_QCOM := true
+
 # Skip VINTF checks for kernel configs since we do not have kernel source
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
